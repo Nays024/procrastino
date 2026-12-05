@@ -1,0 +1,18 @@
+PROCRASTINO! - CORRECCION DE PROGRESO
+
+Esta version conserva el diseño y el contenido original del proyecto. Los unicos cambios funcionales son:
+- El contador original de cada modulo se actualiza como 0/2, 1/2 y 2/2.
+- La barra general avanza 10% por cada experiencia completada.
+- Una experiencia completada queda marcada y no se desmarca al pulsar otra vez.
+- Al completar las dos experiencias de un modulo aparece un aviso de logro desbloqueado.
+- Se actualizan las insignias de los modulos y la insignia final.
+- Se conserva el idioma elegido al navegar entre paginas.
+
+INSTALACION:
+1. Descomprime el ZIP.
+2. Abre la carpeta procrastino.
+3. Reemplaza en tu repositorio de GitHub los archivos del sitio por estos archivos, conservando la estructura de carpetas.
+4. Espera a que GitHub Pages publique los cambios.
+5. Abre la pagina y pulsa Ctrl + F5.
+
+El avance se guarda en el almacenamiento local del navegador mediante la clave existente "procrastino-completed". No se cambia ni se borra el progreso que ya estuviera guardado en ese navegador.
